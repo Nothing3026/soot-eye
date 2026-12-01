@@ -2,7 +2,7 @@
 
 星のピンをつけた男の子が、みずでっぽうでわたる 2D アクション。
 
-遊ぶ場所: https://nothing3026.github.io/mizudeppou-run/
+遊ぶ場所: https://nothing3026.github.io/soot-eye/mizu/
 
 ← → か A D であるく。ジャンプは ↑ / スペース / Z（二段まで）。X でみずでっぽう。
 画面したのボタンでも動ける。
