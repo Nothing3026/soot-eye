@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="みずでっぽうラン">
+  <rect width="32" height="32" rx="8" fill="#8B7CFF"/>
+  <path fill="#3D2A6B" d="M9 18h6v7.2a2.8 2.8 0 0 1-2.8 2.8h-.4A2.8 2.8 0 0 1 9 25.2V18z"/>
+  <rect x="5" y="12" width="13" height="9" rx="3" fill="#F7F1E8"/>
+  <rect x="15" y="13.5" width="12" height="5.5" rx="2.4" fill="#2AA8A0"/>
+  <rect x="25.4" y="14.7" width="2.3" height="3.1" rx="0.7" fill="#F7F1E8"/>
+  <circle cx="24.5" cy="8.2" r="1.7" fill="#8ED44A"/>
+  <circle cx="28" cy="10.4" r="2.2" fill="#F25CA2"/>
+</svg>
